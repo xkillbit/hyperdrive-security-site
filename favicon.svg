@@ -1,17 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2.2" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-  </defs>
-  <rect width="64" height="64" rx="14" fill="#0b0606"/>
-  <g fill="#ea3c3f" filter="url(#glow)">
-    <rect x="16" y="16" width="8" height="32"/>
-    <rect x="40" y="16" width="8" height="32"/>
-    <rect x="16" y="28" width="32" height="8"/>
-  </g>
+  <rect width="64" height="64" fill="#0b0606"/>
+  <polygon points="8,2 24,2 46,32" fill="#ea3c3f" opacity="0.45"/>
+  <polygon points="8,62 24,62 46,32" fill="#ea3c3f" opacity="0.45"/>
+  <polygon points="2,23 2,41 47,32" fill="#ea3c3f"/>
+  <circle cx="46" cy="32" r="8" fill="#ea3c3f" opacity="0.5"/>
+  <circle cx="46" cy="32" r="3.5" fill="#e9e9ed"/>
 </svg>
